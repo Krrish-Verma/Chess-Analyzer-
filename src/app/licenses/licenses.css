@@ -1,0 +1,211 @@
+.licenses-page {
+  padding-block: clamp(65px, 9vw, 125px);
+}
+
+.licenses-page > header {
+  max-width: 900px;
+}
+
+.licenses-page > header h1 {
+  margin: 20px 0 18px;
+  font-family: var(--font-display);
+  font-size: clamp(3.3rem, 7vw, 6.7rem);
+  font-weight: 500;
+  letter-spacing: -0.055em;
+  line-height: 0.94;
+}
+
+.licenses-page > header p {
+  max-width: 720px;
+  margin: 0;
+  color: #8e9ba0;
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+.license-grid {
+  display: grid;
+  align-items: stretch;
+  grid-template-columns: minmax(0, 1.2fr) minmax(280px, 0.8fr);
+  gap: 14px;
+  margin-top: 55px;
+}
+
+.engine-license-card {
+  padding: clamp(25px, 5vw, 48px);
+}
+
+.license-icon {
+  display: grid;
+  width: 52px;
+  height: 52px;
+  place-items: center;
+  border-radius: 15px;
+  background: rgb(32 143 130 / 11%);
+  color: var(--teal-deep);
+}
+
+.engine-license-card > span {
+  display: block;
+  margin-top: 27px;
+  color: rgb(10 24 33 / 46%);
+  font-size: 0.61rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.engine-license-card h2 {
+  margin: 8px 0 13px;
+  font-family: var(--font-display);
+  font-size: clamp(2.2rem, 4vw, 4rem);
+  font-weight: 500;
+  letter-spacing: -0.045em;
+}
+
+.engine-license-card p {
+  max-width: 680px;
+  color: rgb(10 24 33 / 62%);
+  line-height: 1.7;
+}
+
+.engine-license-card code,
+.source-details code {
+  font-family: var(--font-mono);
+  font-size: 0.86em;
+}
+
+.license-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-top: 25px;
+}
+
+.engine-license-card .button-ghost {
+  color: rgb(10 24 33 / 62%);
+}
+
+.license-facts {
+  display: grid;
+  gap: 1px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--line);
+}
+
+.license-facts > div {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background: var(--ink-900);
+  padding: 24px;
+}
+
+.license-facts svg {
+  flex: none;
+  color: var(--teal);
+}
+
+.license-facts strong,
+.license-facts span {
+  display: block;
+}
+
+.license-facts strong {
+  margin-bottom: 4px;
+  color: var(--paper);
+  font-size: 0.73rem;
+}
+
+.license-facts span {
+  color: #7e8c92;
+  font-size: 0.65rem;
+  line-height: 1.5;
+}
+
+.source-details {
+  margin-top: 14px;
+  padding: clamp(24px, 4vw, 42px);
+}
+
+.source-details h2 {
+  margin: 0 0 20px;
+  font-family: var(--font-display);
+  font-size: 2rem;
+  font-weight: 500;
+}
+
+.source-details dl {
+  margin: 0;
+}
+
+.source-details dl > div {
+  display: grid;
+  min-height: 44px;
+  align-items: center;
+  grid-template-columns: minmax(140px, 0.3fr) 1fr;
+  gap: 20px;
+  border-bottom: 1px solid var(--line);
+}
+
+.source-details dt {
+  color: #75858c;
+  font-size: 0.64rem;
+}
+
+.source-details dd {
+  overflow: hidden;
+  margin: 0;
+  color: var(--paper-muted);
+  font-size: 0.68rem;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.source-details > p {
+  margin: 23px 0 0;
+  color: #829097;
+  font-size: 0.69rem;
+  line-height: 1.6;
+}
+
+.board-art-license {
+  display: grid;
+  align-items: start;
+  grid-template-columns: auto 1fr;
+  gap: 20px;
+}
+
+.board-art-license .license-icon {
+  margin-top: 2px;
+}
+
+.board-art-license h2 {
+  margin-bottom: 8px;
+}
+
+.board-art-license p {
+  max-width: 760px;
+  margin: 0;
+  color: var(--paper-muted);
+  line-height: 1.65;
+}
+
+@media (max-width: 780px) {
+  .license-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .source-details dl > div {
+    align-items: start;
+    grid-template-columns: 1fr;
+    gap: 5px;
+    padding-block: 10px;
+  }
+
+  .board-art-license {
+    grid-template-columns: 1fr;
+  }
+}

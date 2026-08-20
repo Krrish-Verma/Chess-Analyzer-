@@ -1,0 +1,127 @@
+.site-header {
+  position: sticky;
+  z-index: 30;
+  top: 0;
+  border-bottom: 1px solid var(--line);
+  background: rgb(247 245 239 / 90%);
+  backdrop-filter: blur(14px);
+}
+
+.header-inner {
+  display: flex;
+  min-height: 62px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.brand-lockup {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+}
+
+.brand-mark {
+  display: grid;
+  width: 31px;
+  height: 31px;
+  rotate: -4deg;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 3px;
+  border: 1px solid var(--line-strong);
+  border-radius: 9px;
+  background: var(--ink-900);
+  padding: 5px;
+  box-shadow: 0 5px 16px rgb(55 47 38 / 10%);
+}
+
+.brand-mark span {
+  border-radius: 2px;
+  background: var(--paper);
+}
+
+.brand-mark span:nth-child(2),
+.brand-mark span:nth-child(3) {
+  background: var(--teal);
+}
+
+.brand-name {
+  font-size: 0.94rem;
+  font-weight: 590;
+  letter-spacing: -0.025em;
+}
+
+.brand-name strong {
+  font-weight: 800;
+}
+
+.header-nav {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.header-nav a {
+  display: inline-flex;
+  min-height: 42px;
+  align-items: center;
+  gap: 8px;
+  border-radius: 9px;
+  color: var(--paper-muted);
+  padding: 0 13px;
+  font-size: 0.84rem;
+  font-weight: 680;
+  transition:
+    color 160ms ease,
+    background 160ms ease;
+}
+
+.header-nav a:hover {
+  background: rgb(45 42 38 / 6%);
+  color: var(--paper);
+}
+
+.site-footer {
+  border-top: 1px solid var(--line);
+  color: var(--paper-muted);
+}
+
+.footer-inner {
+  display: flex;
+  min-height: 114px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  padding-block: 26px;
+}
+
+.footer-inner p {
+  max-width: 850px;
+  margin: 0;
+  font-size: 0.8rem;
+  line-height: 1.65;
+}
+
+.footer-links {
+  display: flex;
+  flex: none;
+  gap: 18px;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.footer-links a:hover {
+  color: var(--teal-deep);
+}
+
+@media (max-width: 650px) {
+  .header-nav a span,
+  .brand-name {
+    display: none;
+  }
+
+  .footer-inner {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

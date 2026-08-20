@@ -1,0 +1,10 @@
+AGENTS.md
+CLAUDE.md
+.next/
+node_modules/
+playwright-report/
+test-results/
+public/stockfish/
+public/licenses/stockfish-GPL-3.0.txt
+public/*.png
+package-lock.json

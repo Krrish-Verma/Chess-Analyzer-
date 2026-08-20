@@ -1,0 +1,25 @@
+.chess-piece {
+  position: relative;
+  z-index: 2;
+  display: block;
+  width: 90%;
+  height: 90%;
+  background-image: var(--piece-image);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+  filter: drop-shadow(0 2px 1px rgb(38 34 29 / 20%));
+  forced-color-adjust: none;
+  pointer-events: none;
+  transition: scale 100ms ease;
+}
+
+.board-square:active .chess-piece {
+  scale: 0.95;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .chess-piece {
+    transition: none;
+  }
+}
